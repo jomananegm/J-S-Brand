@@ -59,20 +59,20 @@ window.JS_PRODUCTS = [
     slug: "big-mood-box",
     name: "The Big Mood Box",
     nameAr: "البوكس الكبير",
-    subtitle: "12 Classic Cinnamon Rolls",
-    subtitleAr: "12 رول سينامون كلاسيك",
-    description: "Twelve Classic Cinnamon Rolls in one J'S box. Made for sharing, splitting with the group chat — or not sharing at all.",
-    descriptionAr: "12 رول كلاسيك في بوكس واحد. للشلة، للبيت، أو ليك لوحدك… مش هنحكم.",
-    pieces: 12,
+    subtitle: "6 Classic Cinnamon Rolls",
+    subtitleAr: "6 رول سينامون كلاسيك",
+    description: "Six Classic Cinnamon Rolls in one J'S box. Made for sharing, splitting with the group chat — or not sharing at all.",
+    descriptionAr: "6 رول كلاسيك في بوكس واحد. للشلة، للبيت، أو ليك لوحدك… مش هنحكم.",
+    pieces: 6,
     unitLabel: "box",
     price: 450,                 // EGP
     deliveryIncluded: true,     // 450 EGP is the full price, delivery in Alexandria included
     image: "assets/images/box-open-angle.webp",
-    imageAlt: "The Big Mood Box open, with 12 Classic Cinnamon Rolls inside",
+    imageAlt: "The Big Mood Box open, with 6 Classic Cinnamon Rolls inside",
     category: "boxes",
     availability: "available",  // "available" | "sold-out" | "coming-soon"
     featured: true,
-    details: { inside: "12 رول سينامون كلاسيك", ingredients: null, allergens: null, size: null }
+    details: { inside: "6 رول سينامون كلاسيك", ingredients: null, allergens: null, size: null }
   },
   {
     id: "classic-roll",

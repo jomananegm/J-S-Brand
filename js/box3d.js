@@ -1,27 +1,29 @@
-/* J'S Big Mood Box — CSS 3D box with 12 rolls. No libraries. */
+/* J'S Big Mood Box — CSS 3D box with N rolls (default 6). No libraries. */
 (function () {
   const ROLL = 'assets/illustrations/roll-top-flat.svg';
   const LOGO = 'assets/brand/wordmark-sticker.svg';
   const SEAL = 'assets/brand/seal.svg';
 
   function JSBox(host, opts = {}) {
-    const o = Object.assign({ maxScale: 1.15, open: false, rx: -30, ry: -32, interactive: true, hint: true, label: "The J'S Big Mood Box with 12 Classic Cinnamon Rolls" }, opts);
+    const o = Object.assign({ count: 6, maxScale: 1.15, open: false, rx: -30, ry: -32, interactive: true, hint: true }, opts);
+    if (!o.label) o.label = `The J'S Big Mood Box with ${o.count} Classic Cinnamon Rolls`;
+    const cols = o.count <= 6 ? 3 : 4, rowsN = Math.ceil(o.count / cols);
     host.classList.add('b3');
-    const rolls = Array.from({ length: 12 }, (_, i) => `<div class="b3-roll" data-i="${i}">${[0, 6, 12, 18].map(z => `<i style="--z:${z}"></i>`).join('')}<img src="${ROLL}" alt="" draggable="false"><span class="tagdot"></span></div>`).join('');
+    const rolls = Array.from({ length: o.count }, (_, i) => `<div class="b3-roll" data-i="${i}">${[0, 6, 12, 18].map(z => `<i style="--z:${z}"></i>`).join('')}<img src="${ROLL}" alt="" draggable="false"><span class="tagdot"></span></div>`).join('');
     host.innerHTML = `<div class="b3-scene"><div class="b3-scale"><div class="b3-rig">
       <div class="b3-f b3-shadow"></div>
       <div class="b3-f b3-tb b3-bottom b3-in"></div>
-      <div class="b3-f b3-tb b3-liner"><div class="b3-rolls">${rolls}</div></div>
+      <div class="b3-f b3-tb b3-liner"><div class="b3-rolls" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rowsN},1fr);gap:${cols === 3 ? 16 : 8}px">${rolls}</div></div>
       <div class="b3-f b3-fb b3-front b3-out"><div class="band"></div><span>LITTLE TREATS. BIG MOODS.</span></div>
       <div class="b3-f b3-fb b3-back b3-out"><div class="band"></div><span>J'S</span></div>
       <div class="b3-f b3-sd b3-left b3-out side" style="font-size:15px"><div class="band"></div><span>A LITTLE SOMETHING GOOD.</span></div>
-      <div class="b3-f b3-sd b3-right b3-out side" style="font-size:15px"><div class="band"></div><span>12 CLASSIC ROLLS</span></div>
+      <div class="b3-f b3-sd b3-right b3-out side" style="font-size:15px"><div class="band"></div><span>${o.count} CLASSIC ROLLS</span></div>
       <div class="b3-f b3-fb b3-front-in b3-in"></div>
       <div class="b3-f b3-fb b3-back-in b3-in"></div>
       <div class="b3-f b3-sd b3-left-in b3-in"></div>
       <div class="b3-f b3-sd b3-right-in b3-in"></div>
       <div class="b3-f b3-tb b3-lidhinge"><div class="b3-lid">
-        <div class="b3-lid-out"><div class="lidart"><img src="${LOGO}" alt="" draggable="false"><b>THE BIG MOOD BOX</b><small>12 CLASSIC CINNAMON ROLLS</small></div><img class="seal" src="${SEAL}" alt="" draggable="false"></div>
+        <div class="b3-lid-out"><div class="lidart"><img src="${LOGO}" alt="" draggable="false"><b>THE BIG MOOD BOX</b><small>${o.count} CLASSIC CINNAMON ROLLS</small></div><img class="seal" src="${SEAL}" alt="" draggable="false"></div>
         <div class="b3-lid-in"><span>A LITTLE SOMETHING GOOD.</span></div>
         <div class="b3-lip"></div>
       </div></div>

@@ -7,7 +7,7 @@ with sync_playwright() as pw:
     b=pw.chromium.launch(args=['--no-sandbox','--allow-file-access-from-files'])
     pg=b.new_page(viewport={'width':1300,'height':1300},device_scale_factor=1)
     pg.goto('file://'+root+'tools/render.html'); pg.wait_for_timeout(1500)
-    for sid,name in [('r-box-angle','box-open-angle'),('r-box-top','box-top-12'),('r-box-closed','box-closed'),('r-shared','box-shared'),('r-og','og-image'),('r-icon','icon-512')]:
+    for sid,name in [('r-box-angle','box-open-angle'),('r-box-top','box-top'),('r-box-closed','box-closed'),('r-shared','box-shared'),('r-og','og-image'),('r-icon','icon-512')]:
         el=pg.query_selector('#'+sid); path=f'/tmp/{name}.png'; el.screenshot(path=path)
         im=Image.open(path).convert('RGB')
         if name in ('og-image',): im.save(root+'assets/images/og-image.png', optimize=True)

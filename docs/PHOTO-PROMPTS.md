@@ -13,12 +13,12 @@ Then save it in `assets/images/` and set the path in `js/config.js → photos`.
 
 | Config key | File | Prompt (add the shared style) |
 |---|---|---|
-| `boxOpen` | photo-box-open.jpg | A burgundy cardboard bakery box with its lid open, twelve classic iced cinnamon rolls in a 4×3 grid on cream checkerboard liner paper, 3/4 angle from above, on a blush pink surface |
-| `boxTop` | photo-box-top.jpg | Overhead flat-lay of an open bakery box with 12 iced cinnamon rolls in neat rows, checkerboard liner, blush background |
+| `boxOpen` | photo-box-open.jpg | A burgundy cardboard bakery box with its lid open, six classic iced cinnamon rolls in a 3×2 grid on cream checkerboard liner paper, 3/4 angle from above, on a blush pink surface |
+| `boxTop` | photo-box-top.jpg | Overhead flat-lay of an open bakery box with 6 iced cinnamon rolls in neat rows, checkerboard liner, blush background |
 | `boxClosed` | photo-box-closed.jpg | Closed burgundy bakery box with a round pink sticker seal, on a burgundy backdrop, soft spotlight |
 | `swirl` | photo-swirl.jpg | Extreme macro close-up of a cinnamon roll spiral, golden dough layers and dark cinnamon swirl |
 | `icing` | photo-icing.jpg | Macro of glossy white icing dripping over a warm cinnamon roll |
-| `shared` | photo-shared.jpg | Four friends' hands reaching into an open box of 12 iced cinnamon rolls on a café table, candid, faces not shown |
+| `shared` | photo-shared.jpg | Three friends' hands reaching into an open box of 6 iced cinnamon rolls on a café table, candid, faces not shown |
 | hero | hero-classic-roll.jpg | One classic iced cinnamon roll on a checkerboard plate, top-down, burgundy background, dramatic light |
 | `founder.photo` | founder-jana.jpg | **Use a real photo of Jana only.** Never generate a founder portrait. |
 

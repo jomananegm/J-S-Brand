@@ -764,3 +764,6 @@ html[dir=rtl] .sticker.lg{font-size:17px}
 .comm-badge{display:inline-block;font:400 16px/1 var(--display);letter-spacing:.06em;background:var(--cream);color:var(--bur);border:2px solid var(--esp);border-radius:999px;padding:9px 16px;transform:rotate(-2deg);box-shadow:3px 3px 0 #0009}
 .signed{font:400 26px/1 var(--display);color:var(--blush)}
 @media (max-width:600px){.comm-steps{grid-template-columns:minmax(0,1fr)}}
+
+/* v5 — 6 رول في البوكس */
+.tray{grid-template-columns:repeat(3,minmax(0,1fr))}

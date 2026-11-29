@@ -3,7 +3,7 @@
 ## Positioning
 **J'S is not a bakery. It's a mood.**
 J'S is an everyday little-treat brand for Gen Z, students and friend groups in Alexandria.
-It starts with one hero product, **The Big Mood Box** (12 Classic Cinnamon Rolls, 450 EGP, delivery included), and grows from there.
+It starts with one hero product, **The Big Mood Box** (6 Classic Cinnamon Rolls, 450 EGP, delivery included), and grows from there.
 
 - **Tagline:** A LITTLE SOMETHING GOOD.
 - **Campaign line:** LITTLE TREATS. BIG MOODS.
@@ -11,7 +11,7 @@ It starts with one hero product, **The Big Mood Box** (12 Classic Cinnamon Rolls
 
 ### Why "The Big Mood Box"
 - It takes the campaign line ("Big moods") and makes it something you can order. Every time someone says the product name, they say the brand idea.
-- 12 rolls is a group-size format. The name tells you it's for sharing.
+- 6 rolls is a sharing format for a small group. The name tells you it's for sharing.
 - It leaves room for a smaller sibling later: the **Mini Mood Box**, already listed as "Coming later".
 
 ## Logo system (assets/brand/)
@@ -57,11 +57,11 @@ Checkerboard liner paper · admit-one tickets with punched sides · round sticke
 
 ## Voice
 Short, warm, a little cheeky. Talk like a friend handing over a box, never like a sales pitch.
-- ✅ "Twelve rolls go a long way." · "One price. That's it." · "No judgment."
+- ✅ "Six rolls, one big mood." · "One price. That's it." · "No judgment."
 - ❌ "Indulge in our premium artisanal…" · fake urgency · fake reviews
 
 ## Packaging (as rendered on the site)
-- **Lid outside:** burgundy, sticker wordmark, "THE BIG MOOD BOX / 12 CLASSIC CINNAMON ROLLS", seal in the corner.
+- **Lid outside:** burgundy, sticker wordmark, "THE BIG MOOD BOX / 6 CLASSIC CINNAMON ROLLS", seal in the corner.
 - **Lid inside:** blush and cream checkerboard with a "A LITTLE SOMETHING GOOD." label. This is the unboxing moment.
 - **Walls:** burgundy with a checkerboard band. Front reads "LITTLE TREATS. BIG MOODS."
-- **Liner:** cream checker paper, rolls in a 4 × 3 grid.
+- **Liner:** cream checker paper, rolls in a 3 × 2 grid.

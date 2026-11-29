@@ -15,9 +15,9 @@ You can reuse every line here in captions, stories and ads.
 ## The offer (say it the same way everywhere)
 | English | عامية مصرية |
 |---|---|
-| The Big Mood Box — 12 Classic Cinnamon Rolls | البوكس الكبير — ١٢ رول كلاسيك |
+| The Big Mood Box — 6 Classic Cinnamon Rolls | البوكس الكبير — 6 رول كلاسيك |
 | 450 EGP, delivery included. | ٤٥٠ جنيه شامل التوصيل… ولا جنيه زيادة. |
-| = 37.5 EGP a roll | يعني ٣٧.٥ جنيه للرول بس |
+| = 75 EGP a roll | يعني 75 جنيه للرول بس |
 | Split the box. | قسّمها على الشلة. |
 | Order for the group | اطلب للشلة |
 
@@ -42,10 +42,10 @@ You can reuse every line here in captions, stories and ads.
 | Just because | من غير سبب | من غير سبب… وده أحلى سبب. |
 
 ## Split-the-box lines (also work as story stickers)
-- 1 person: الـ١٢ ليك لوحدك؟ مش هنحكم عليك.
-- 2 people: ٦ و٦… قسمة عادلة.
-- 4 people: ٣ لكل واحد. الكلاسيك.
-- 12 people: واحدة لكل واحد… اختار صح.
+- 1 person: الـ6 ليك لوحدك؟ مش هنحكم عليك.
+- 2 people: 3 و3… قسمة عادلة.
+- 3 people: 2 لكل واحد. الكلاسيك.
+- 6 people: واحدة لكل واحد… اختار صح.
 
 ## Voice rules
 - العنوان بالعامية الأول. لو فيه إنجليزي، يبقى سطر صغير تحته ومش ترجمة حرفية.

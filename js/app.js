@@ -32,10 +32,10 @@ const MEDIA = {
   forkPull: { src: 'assets/photos/anim-fork-pull.webp', anim: true, ar: 'السحبة', alt: 'شوكة بتسحب حتة من الرول' },
   drizzle: { src: 'assets/photos/anim-drizzle.webp', anim: true, ar: 'أيسينج على الآخر', alt: 'أيسينج بيسيح على الرول' },
   icingMotion: { src: 'assets/photos/anim-icing-motion.webp', anim: true, ar: 'J\'S بتتحرك', alt: 'رول J\'S والأيسينج بيتصب' },
-  boxOpen: { src: 'assets/images/box-open-angle.webp', render: true, ar: 'البوكس الكبير', alt: 'البوكس الكبير مفتوح وفيه 12 رول' },
-  boxTop: { src: 'assets/images/box-top-12.webp', render: true, ar: '12 رول جنب بعض', alt: 'البوكس من فوق وفيه 12 رول' },
+  boxOpen: { src: 'assets/images/box-open-angle.webp', render: true, ar: 'البوكس الكبير', alt: 'البوكس الكبير مفتوح وفيه 6 رول' },
+  boxTop: { src: 'assets/images/box-top.webp', render: true, ar: '6 رول جنب بعض', alt: 'البوكس من فوق وفيه 6 رول' },
   boxClosed: { src: 'assets/images/box-closed.webp', render: true, ar: 'مقفول ومستنيك', alt: 'البوكس الكبير مقفول' },
-  shared: { src: 'assets/images/box-shared.webp', render: true, ar: 'مود كبير… للشلة', alt: 'البوكس متقسم على 4 صحاب' }
+  shared: { src: 'assets/images/box-shared.webp', render: true, ar: 'مود كبير… للشلة', alt: 'البوكس متقسم على 3 صحاب' }
 };
 const photo = k => (C.photos && C.photos[k]) || MEDIA[k].src;
 const isRender = k => !!MEDIA[k].render && !(C.photos && C.photos[k]);
@@ -198,7 +198,7 @@ function renderFaq() {
   const d = C.delivery, box = byId('big-mood-box'), single = byId('classic-roll');
   const qa = [
     ['أطلب إزاي؟', `ضيف ${esc(nm(box))}، اكتب بياناتك في <a href="#order">صفحة الطلب</a>، ودوس <b>كمّل على الواتساب</b>. هتلاقي الرسالة مكتوبة جاهزة — دوس إرسال بس.`],
-    ['البوكس فيه إيه؟', `${esc(box.details.inside)}. بوكس واحد، 12 رول.`],
+    ['البوكس فيه إيه؟', `${esc(box.details.inside)}. بوكس واحد، ${box.pieces} رول.`],
     ['بكام؟', isNum(box.price) ? `${fmt(box.price)} للبوكس${box.deliveryIncluded ? '، شامل التوصيل في ' + esc(cityAr) + '. مفيش أي حاجة زيادة' : ''}.` : 'J\'S بتأكد السعر معاك على الواتساب.'],
     ['كده الطلب اتأكد؟', 'لسه. رسالتك دي طلب، وJ\'S بترد تأكد التوفر وميعاد التوصيل. الطلب بيتأكد لما J\'S تقول.'],
     ['بتوصّلوا فين؟', `${esc(cityAr)}. ${d.areas.length ? 'المناطق دلوقتي: ' + esc(d.areas.join('، ')) + '.' : 'اكتب منطقتك في الفورم وJ\'S هتأكد التوصيل ليها.'}`],
@@ -440,7 +440,7 @@ if (hp && !reduced) {
 }
 
 /* ---------- البوكس الـ 3D ---------- */
-const box = window.JSBox ? JSBox($('#box3d'), { open: false, rx: -22, ry: -30, hint: false, label: 'البوكس الكبير من J\'S وفيه 12 رول', help: '. اسحب أو استخدم الأسهم عشان تلفّه، ودوس Enter عشان تفتح أو تقفل الغطا.' }) : null;
+const box = window.JSBox ? JSBox($('#box3d'), { open: false, rx: -22, ry: -30, hint: false, count: byId('big-mood-box').pieces || 6, label: `البوكس الكبير من J'S وفيه ${byId('big-mood-box').pieces || 6} رول`, help: '. اسحب أو استخدم الأسهم عشان تلفّه، ودوس Enter عشان تفتح أو تقفل الغطا.' }) : null;
 if (box) $('#box3d').insertAdjacentHTML('beforeend', '<div class="b3-hint" dir="rtl">اسحب عشان تلفّه · دوس عشان تفتحه</div>');
 const STEPS = [{ open: false, v: [-22, -30], price: false }, { open: true, v: [-30, -24], price: false }, { open: true, v: [-68, 0], price: false }, { open: true, v: [-32, -36], price: true }];
 let autoplay = null, stepIdx = 0;
@@ -472,11 +472,11 @@ if (box) {
 /* ---------- قسّمها على الشلة ---------- */
 const COLORS = [['#FDF2D2', '#28110C'], ['#5E0B13', '#FDF2D2'], ['#603027', '#FDF2D2'], ['#E1ACB5', '#28110C'], ['#28110C', '#FDF2D2'], ['#F2CDD3', '#28110C'], ['#C98444', '#28110C'], ['#9C3A46', '#FDF2D2'], ['#EBD9B4', '#28110C'], ['#7A1420', '#FDF2D2'], ['#D98E9B', '#28110C'], ['#B56A31', '#FDF2D2']];
 const LETTERS = ['أ', 'ب', 'ج', 'د', 'ه', 'و', 'ز', 'ح', 'ط', 'ي', 'ك', 'ل'];
-const QUIPS = { 1: 'الـ12 ليك لوحدك؟ مش هنحكم عليك.', 2: '6 و6… قسمة عادلة.', 3: '4 لكل واحد. حسبة سهلة.', 4: '3 لكل واحد. الكلاسيك.', 6: '2 لكل واحد. الكل كسبان.', 12: 'واحدة لكل واحد… اختار صح.' };
-$('#tray').innerHTML = Array.from({ length: 12 }, () => '<div class="r"><img src="assets/illustrations/roll-top-flat.svg" alt="" width="120" height="120"><b></b></div>').join('');
+const QUIPS = { 1: 'الـ6 ليك لوحدك؟ مش هنحكم عليك.', 2: '3 و3… قسمة عادلة.', 3: '2 لكل واحد. الكلاسيك.', 6: 'واحدة لكل واحد… اختار صح.' };
+$('#tray').innerHTML = Array.from({ length: byId('big-mood-box').pieces || 6 }, () => '<div class="r"><img src="assets/illustrations/roll-top-flat.svg" alt="" width="120" height="120"><b></b></div>').join('');
 $('#splitOut').insertAdjacentHTML('afterend', '<p id="splitQuip" class="quip"></p>');
 function renderSplit() {
-  const n = Number($('#friends').value), b12 = byId('big-mood-box'), pieces = b12.pieces || 12;
+  const n = Number($('#friends').value), b12 = byId('big-mood-box'), pieces = b12.pieces || 6;
   const base = Math.floor(pieces / n), extra = pieces % n, owner = [];
   for (let f = 0; f < n; f++) for (let k = 0; k < base + (f < extra ? 1 : 0); k++) owner.push(f);
   $$('#tray .r').forEach((r, i) => { const f = owner[i]; $('b', r).textContent = LETTERS[f]; r.style.setProperty('--c', COLORS[f][0]); r.style.setProperty('--fg', COLORS[f][1]); r.classList.remove('pop'); void r.offsetWidth; r.classList.add('pop'); });
