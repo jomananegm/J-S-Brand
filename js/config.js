@@ -65,8 +65,8 @@ window.JS_PRODUCTS = [
     descriptionAr: "6 رول كلاسيك في بوكس واحد. للشلة، للبيت، أو ليك لوحدك… مش هنحكم.",
     pieces: 6,
     unitLabel: "box",
-    price: 450,                 // EGP
-    deliveryIncluded: true,     // 450 EGP is the full price, delivery in Alexandria included
+    price: 350,                 // EGP
+    deliveryIncluded: true,     // 350 EGP is the full price, delivery in Alexandria included
     image: "assets/images/box-open-angle.webp",
     imageAlt: "The Big Mood Box open, with 6 Classic Cinnamon Rolls inside",
     category: "boxes",

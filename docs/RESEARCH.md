@@ -10,14 +10,14 @@
 | **3D product staging (Awwwards)** | A tight palette, 3D and motion used as the main storytelling tool. | A CSS 3D box in brand colours, with no heavy WebGL libraries, so it stays fast on phones. |
 
 ## Psychology applied on the site
-1. **All-in price, shown up front: "450 EGP, delivery included."**
+1. **All-in price, shown up front: "350 EGP, delivery included."**
    Hidden fees that show up at checkout are seen as sneaky by 86% of shoppers in Which?'s research.
    In StubHub's field test, shoppers who met fees only at checkout were much more likely to drop off than those shown the full price up front.
    J'S shows the full price everywhere: hero, product page, cart and WhatsApp message.
-2. **Price per roll: "= 75 EGP a roll."**
+2. **Price per roll — removed: the site shows the box price only.**
    A bundle price that divides cleanly shifts attention from the whole box to the single unit, which makes the purchase easier to justify.
 3. **Split the box (social proof → social math).**
-   The slider turns 450 into "150 EGP each" for 3 friends and shows whose rolls are whose.
+   The slider turns 350 into "≈116.67 EGP each" for 3 friends and shows whose rolls are whose.
    It reframes the price around the real buyer, a group, and gives a ready-made reason to share the link in the group chat.
 4. **Occasion framing.** *What's the mood?* (study night, girls' night, birthday, office, just because) gives people permission to treat themselves without needing a special day.
    It also carries the mood into the order note, so J'S knows the context.

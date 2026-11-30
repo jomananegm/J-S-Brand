@@ -79,7 +79,7 @@ function buyBlock(p, ctx) {
   badges.push(canBuy(p) ? '<li class="ok">متاح للطلب</li>' : `<li class="soon">${p.availability === 'sold-out' ? 'خلص حاليًا' : 'قريب'}</li>`);
   if (p.deliveryIncluded) badges.push('<li>التوصيل مشمول</li>');
   badges.push(`<li>${esc(cityAr)}</li>`);
-  const price = `<span class="price${isNum(p.price) ? '' : ' tbc'}">${esc(priceLabel(p))}${isNum(p.price) && p.deliveryIncluded ? '<small>شامل</small>' : ''}</span>${unitPrice(p) ? `<span class="unit">يعني ${unitPrice(p)}</span>` : ''}`;
+  const price = `<span class="price${isNum(p.price) ? '' : ' tbc'}">${esc(priceLabel(p))}${isNum(p.price) && p.deliveryIncluded ? '<small>شامل</small>' : ''}</span>`;
   if (!canBuy(p)) return `<div class="buy"><div class="pricerow">${price}</div><ul class="badges">${badges.join('')}</ul><p class="note">لسه مش متاح للطلب.</p></div>`;
   return `<div class="buy" data-pid="${esc(p.id)}">
     <div class="pricerow">${price}</div>

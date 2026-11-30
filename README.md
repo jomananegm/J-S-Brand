@@ -14,7 +14,7 @@ Everything you need to change is in **`js/config.js`**:
 
 | Setting | What it does |
 |---|---|
-| `JS_PRODUCTS[0].price` | Big Mood Box price — **450** EGP, delivery included (`deliveryIncluded: true`) |
+| `JS_PRODUCTS[0].price` | Big Mood Box price — **350** EGP, delivery included (`deliveryIncluded: true`) |
 | `social.instagramUrl` | Paste the exact Instagram profile link. Until then the footer shows "Link coming soon". |
 | `delivery.areas` | A list of areas turns the area field into a dropdown. If it's empty, customers type their area. |
 | `delivery.eta` | Delivery time text. Only set this if you can promise it. |

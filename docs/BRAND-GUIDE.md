@@ -3,7 +3,7 @@
 ## Positioning
 **J'S is not a bakery. It's a mood.**
 J'S is an everyday little-treat brand for Gen Z, students and friend groups in Alexandria.
-It starts with one hero product, **The Big Mood Box** (6 Classic Cinnamon Rolls, 450 EGP, delivery included), and grows from there.
+It starts with one hero product, **The Big Mood Box** (6 Classic Cinnamon Rolls, 350 EGP, delivery included), and grows from there.
 
 - **Tagline:** A LITTLE SOMETHING GOOD.
 - **Campaign line:** LITTLE TREATS. BIG MOODS.
