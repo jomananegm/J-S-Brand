@@ -339,7 +339,7 @@ input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;bac
 .buy{display:grid;gap:14px;margin-top:10px}
 .pricerow{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px}
 .price{font:400 46px/1 var(--display);color:var(--esp);white-space:nowrap}
-.price small{font:600 15px/1 var(--body);color:var(--coffee);margin-inline-start:4px}
+.price small{font:600 15px/1 var(--body);color:var(--coffee);margin-inline-start:10px}
 .price.tbc{font:600 16px/1.3 var(--body);color:var(--coffee);white-space:normal}
 .unit{font-weight:600;color:var(--coffee);font-size:14px}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
